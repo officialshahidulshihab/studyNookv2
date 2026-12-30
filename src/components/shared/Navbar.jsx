@@ -56,8 +56,8 @@ const Navbar = () => {
           
         </ul>
         <div className="hidden items-center gap-4 md:flex">
-          <Link href="#">Login</Link>
-          <Button>Sign Up</Button>
+          <Link href="/login"><Button variant="outline" className={'hover:bg-[#e5a527]'}>Login</Button></Link>
+          <Link href={'/signup'}><Button className={'bg-[#125139]'}>Sign Up</Button></Link>
         </div>
       </header>
       {isMenuOpen && (

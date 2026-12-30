@@ -33,7 +33,7 @@ const steps = [
 ];
 const HowItWorks = () => {
     return (
-        <section className="bg-[#f3f5ec] px-6 py-16 my-10">
+        <section id="how-it-works" className="scroll-mt-24 bg-[#f3f5ec] px-6 py-16 my-10 ">
       <div className="mx-auto max-w-6xl">
         {/* Section Header */}
         <div className="mb-9">

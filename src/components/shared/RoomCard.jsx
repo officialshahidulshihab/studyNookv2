@@ -1,5 +1,6 @@
 import { Button } from '@heroui/react';
 import Image from 'next/image';
+import Link from 'next/link';
 import React from 'react';
 import { BsArrowRight } from 'react-icons/bs';
 import { LuLayers3, LuUsersRound } from 'react-icons/lu';
@@ -74,12 +75,14 @@ const RoomCard = ({room}) => {
         </div>
 
         {/* Button */}
+        <Link href={`/rooms/${room._id}`}>
         <Button
           className="mt-3.5 w-full rounded-[10px] bg-[#125a43] text-sm font-medium text-white"
           
         >
           View Details <BsArrowRight className="text-[13px]" />
         </Button>
+        </Link>
       </div>
     </div>
     );

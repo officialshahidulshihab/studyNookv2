@@ -1,9 +1,11 @@
-import { Button } from '@heroui/react';
-import React from 'react';
-import { BsArrowRight } from 'react-icons/bs';
+"use client"
+import { Button } from "@heroui/react";
+import Link from "next/link";
+import React from "react";
+import { BsArrowRight } from "react-icons/bs";
 const Banner = () => {
-    return (
-         <section
+  return (
+    <section
       className="relative min-h-[535px] w-full overflow-hidden bg-cover bg-center"
       style={{
         backgroundImage: "url('/studynook-reading-room.jpg')",
@@ -35,24 +37,25 @@ const Banner = () => {
 
           {/* Buttons */}
           <div className="mt-6 flex items-center gap-4">
-            <Button
-              className="h-[40px] rounded-[7px] flex items-center bg-[#e5a527] px-5 text-sm font-medium text-[#172017] shadow-none"
-              
-            >
+            <Link href={'/rooms'}>
+            <Button className="h-[40px] rounded-[7px] flex items-center bg-[#e5a527] px-5 text-sm font-medium text-[#172017] shadow-none">
               Explore Rooms <BsArrowRight className="text-[12px]" />
-            </Button>
+            </Button></Link>
 
-            <Button
-              variant="outline"
-              className="h-[40px] rounded-full border-white/80 bg-transparent px-5 text-sm font-medium text-white"
-            >
-              How it works
-            </Button>
+            <Link href="#how-it-works" >
+            
+              <Button
+                variant="outline"
+                className="h-[40px] rounded-full border-white/80 bg-transparent px-5 text-sm font-medium text-white"
+              >
+                How it works
+              </Button>
+            </Link>
           </div>
         </div>
       </div>
     </section>
-    );
+  );
 };
 
 export default Banner;

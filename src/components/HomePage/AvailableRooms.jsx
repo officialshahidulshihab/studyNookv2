@@ -3,6 +3,7 @@ import { Button } from '@heroui/react';
 import React from 'react';
 import { BiArrowBack, BiArrowToRight } from 'react-icons/bi';
 import RoomCard from '../shared/RoomCard';
+import Link from 'next/link';
 
 const AvailableRooms = async() => {
     const data=await getHomeData();
@@ -16,7 +17,8 @@ const AvailableRooms = async() => {
                         Find a little more quiet for reading, revision, or the work that needs your full attention.
                     </p></div>
                     <div>
-                        <Button className={"hover:bg-[#e5a527]"} variant='outline'>Browse all rooms <BiArrowToRight></BiArrowToRight></Button>
+                        <Link href={'/rooms'}>
+                        <Button className={"hover:bg-[#e5a527]"} variant='outline'>Browse all rooms <BiArrowToRight></BiArrowToRight></Button></Link>
                     </div>
                 </div>
             </div>
